@@ -1,0 +1,39 @@
+# Ignore everything
+*
+
+# Allow data and notebooks
+!data/
+!data/**
+!notebooks/
+!notebooks/**
+!README.md
+!.gitignore
+!LICENSE
+
+# Ignore backup/copy directories
+data - Copy/
+
+# Ignore loose CSV files in root (they belong in data/)
+/*.csv
+
+# Large data files (exceed GitHub's 50MB/100MB limits)
+data/SSP_raw_data.csv
+data/temp_morbidity_df.csv
+data/future_paths.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore environment files
+.env
+*.log
